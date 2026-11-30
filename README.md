@@ -5,10 +5,10 @@
 
 <!-- Quick Links Bar (XP Toolbar Style) -->
 <p align="center">
-  <a href="www.linkedin.com/in/tasnim-ammar-6a7a633a1">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
     <img src="https://img.shields.io/badge/LinkedIn-0961CA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:tasnimammar2005@gmail.com">
+  <a href="mailto:YOUR-EMAIL@example.com">
     <img src="https://img.shields.io/badge/Outlook_Express-2377DE?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Status-Open_to_PFE_Internship_2027-379E37?style=for-the-badge" alt="PFE Internship" />
@@ -121,8 +121,7 @@ quote: "My work speaks for itself."
 ### 📈 System Performance (`Task Manager`)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ammartasnim&show_icons=true&bg_color=f7f9fc&title_color=1f4d91&icon_color=2377de&text_color=3a414b&border_color=9db2c8" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ammartasnim&layout=compact&bg_color=f7f9fc&title_color=1f4d91&text_color=3a414b&border_color=9db2c8" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&bg_color=f7f9fc&title_color=1f4d91&text_color=3a414b&border_color=9db2c8" height="165" alt="Top Languages" />
 </p>
 
 <!-- Windows XP Footer Taskbar -->
