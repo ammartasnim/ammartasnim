@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="245" viewBox="0 0 900 245">
+  <defs>
+    <!-- XP Titlebar Blue Gradient -->
+    <linearGradient id="xpTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0961ca"/>
+      <stop offset="55%" stop-color="#2377de"/>
+      <stop offset="82%" stop-color="#398fed"/>
+      <stop offset="100%" stop-color="#185db6"/>
+    </linearGradient>
+    <linearGradient id="xpTitleGloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="28%" stop-color="#ffffff" stop-opacity="0.0"/>
+      <stop offset="75%" stop-color="#000000" stop-opacity="0.0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.16"/>
+    </linearGradient>
+    <!-- Sidebar Gradient -->
+    <linearGradient id="xpSidebar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7ba2e7"/>
+      <stop offset="40%" stop-color="#c9daf5"/>
+      <stop offset="100%" stop-color="#edf4fc"/>
+    </linearGradient>
+    <!-- Close Button -->
+    <linearGradient id="xpClose" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#efa18f"/>
+      <stop offset="65%" stop-color="#d23b22"/>
+      <stop offset="100%" stop-color="#9a1b0e"/>
+    </linearGradient>
+    <!-- Min/Max Button -->
+    <linearGradient id="xpBtn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#55b6f3"/>
+      <stop offset="70%" stop-color="#1a62b9"/>
+    </linearGradient>
+    <!-- Address Bar -->
+    <linearGradient id="xpToolbar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ece9d8"/>
+    </linearGradient>
+    <!-- Taskbar -->
+    <linearGradient id="xpTaskbar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3a93eb"/>
+      <stop offset="15%" stop-color="#1c78d1"/>
+      <stop offset="85%" stop-color="#125bc2"/>
+      <stop offset="100%" stop-color="#0b43a4"/>
+    </linearGradient>
+    <!-- Start Button -->
+    <linearGradient id="xpStart" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5cc45c"/>
+      <stop offset="50%" stop-color="#379e37"/>
+      <stop offset="100%" stop-color="#227522"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer XP Window Frame -->
+  <rect x="2" y="2" width="896" height="241" rx="8" ry="8" fill="#ece9d8" stroke="#0831d9" stroke-width="2"/>
+
+  <!-- Title Bar -->
+  <path d="M 3 10 Q 3 3 10 3 L 890 3 Q 897 3 897 10 L 897 32 L 3 32 Z" fill="url(#xpTitle)"/>
+  <path d="M 3 10 Q 3 3 10 3 L 890 3 Q 897 3 897 10 L 897 32 L 3 32 Z" fill="url(#xpTitleGloss)"/>
+
+  <!-- Window Icon (Pin / Star badge) -->
+  <circle cx="19" cy="17.5" r="7.5" fill="#91c3ff" stroke="#ffffff" stroke-width="1.2"/>
+  <text x="19" y="21" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="10" font-weight="bold" fill="#0961ca">★</text>
+
+  <!-- Window Title -->
+  <text x="34" y="22" font-family="Tahoma, 'Trebuchet MS', sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Tasnim Ammar — Windows Explorer</text>
+
+  <!-- Window Controls: _  □  × -->
+  <rect x="816" y="7" width="21" height="20" rx="3" fill="url(#xpBtn)" stroke="#ffffff" stroke-width="1"/>
+  <text x="826.5" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">_</text>
+
+  <rect x="840" y="7" width="21" height="20" rx="3" fill="url(#xpBtn)" stroke="#ffffff" stroke-width="1"/>
+  <rect x="846" y="12" width="9" height="9" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+
+  <rect x="864" y="7" width="24" height="20" rx="3" fill="url(#xpClose)" stroke="#ffffff" stroke-width="1"/>
+  <text x="876" y="21.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff">×</text>
+
+  <!-- Menu Bar -->
+  <rect x="3" y="32" width="894" height="22" fill="#ece9d8"/>
+  <line x1="3" y1="54" x2="897" y2="54" stroke="#b5b2a4" stroke-width="1"/>
+  <text x="14" y="47" font-family="Tahoma, sans-serif" font-size="11.5" fill="#222222">File     Edit     View     Favorites     Tools     Help</text>
+
+  <!-- Address Toolbar -->
+  <rect x="3" y="54" width="894" height="28" fill="url(#xpToolbar)"/>
+  <line x1="3" y1="82" x2="897" y2="82" stroke="#c2c2c2" stroke-width="1"/>
+  <text x="14" y="72" font-family="Tahoma, sans-serif" font-size="11" fill="#444444">Address</text>
+  <rect x="64" y="58" width="760" height="20" fill="#ffffff" stroke="#7f9db9" stroke-width="1"/>
+  <text x="73" y="72" font-family="Tahoma, sans-serif" font-size="11.5" fill="#333333">C:\Users\Tasnim\GitHub\My_Story</text>
+  <rect x="832" y="58" width="54" height="20" rx="2" fill="#e3e0d1" stroke="#7f9db9" stroke-width="1"/>
+  <text x="859" y="72" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="11" font-weight="bold" fill="#227522">→ Go</text>
+
+  <!-- Left Explorer Sidebar -->
+  <rect x="3" y="82" width="185" height="133" fill="url(#xpSidebar)"/>
+  <line x1="188" y1="82" x2="188" y2="215" stroke="#b8cae8" stroke-width="1"/>
+  <text x="16" y="102" font-family="Tahoma, sans-serif" font-size="12.5" font-weight="bold" fill="#215dc6">Folders</text>
+
+  <rect x="12" y="110" width="166" height="22" fill="#ffffff" fill-opacity="0.65" stroke="#9bb9df" stroke-width="1"/>
+  <text x="20" y="125" font-family="Tahoma, sans-serif" font-size="11.5" font-weight="bold" fill="#214b8c">💻  Welcome.exe</text>
+  <text x="20" y="149" font-family="Tahoma, sans-serif" font-size="11.5" fill="#214b8c">📁  FullStack_Projects</text>
+  <text x="20" y="173" font-family="Tahoma, sans-serif" font-size="11.5" fill="#214b8c">⭐  FunkyPinzz_App</text>
+
+  <!-- Right Main Content Canvas -->
+  <rect x="188" y="82" width="709" height="133" fill="#f7f9fc"/>
+  <text x="214" y="106" font-family="Tahoma, sans-serif" font-size="11" font-weight="bold" letter-spacing="1.4" fill="#5f78a7">MY STORY — C:\PORTFOLIO</text>
+  <text x="214" y="138" font-family="Tahoma, 'Trebuchet MS', sans-serif" font-size="27" font-weight="bold" fill="#1f4d91">Hi, I'm Tasnim Ammar 👋</text>
+  <text x="214" y="164" font-family="Tahoma, sans-serif" font-size="13.5" fill="#3a414b">3rd-Year Information Systems Development (DSI) Student • ISET-Charguia, Tunis</text>
+  <text x="214" y="187" font-family="Tahoma, sans-serif" font-size="13" fill="#3a414b">Creative maker &amp; logical problem solver — building <tspan font-weight="bold" fill="#c36a52">Full-Stack Web, Mobile &amp; Data</tspan> apps.</text>
+
+  <!-- Bottom Windows XP Taskbar -->
+  <rect x="3" y="215" width="894" height="27" rx="0" fill="url(#xpTaskbar)"/>
+  <!-- Start Button -->
+  <path d="M 3 215 L 88 215 Q 96 228.5 88 242 L 3 242 Z" fill="url(#xpStart)"/>
+  <text x="45" y="233" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="13" font-weight="bold" font-style="italic" fill="#ffffff">start</text>
+
+  <!-- Active Task Tab -->
+  <rect x="104" y="218" width="210" height="21" rx="3" fill="#2d70cf" stroke="#1451a5" stroke-width="1"/>
+  <text x="115" y="232" font-family="Tahoma, sans-serif" font-size="11" fill="#ffffff">★  My Story — Windows Explorer</text>
+
+  <!-- System Tray -->
+  <rect x="780" y="215" width="117" height="27" fill="#1290e8"/>
+  <text x="838" y="232" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="11" fill="#ffffff">🔊  🔋  Tunis, TN</text>
+</svg>
