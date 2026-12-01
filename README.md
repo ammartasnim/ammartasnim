@@ -35,7 +35,7 @@ quote: "My work speaks for itself."
 ### 🗂️ Explore My Folders (Click to Open)
 
 <details open>
-  <summary><b>📁 01_Featured_Projects — What I've Built</b></summary>
+  <summary><b>📁 Featured_Projects — What I've Built</b></summary>
   <br />
   <table>
     <tr>
@@ -72,7 +72,7 @@ quote: "My work speaks for itself."
 </details>
 
 <details>
-  <summary><b>🛠️ 02_Control_Panel — Tools & Tech Stack</b></summary>
+  <summary><b>🛠️ Control_Panel — Tools & Tech Stack</b></summary>
   <br />
   <p>
     <b>Frontend & Mobile:</b><br />
@@ -105,16 +105,7 @@ quote: "My work speaks for itself."
   </p>
 </details>
 
-<details>
-  <summary><b>🌟 03_My_Values — How I Work</b></summary>
-  <br />
-  <ul>
-    <li><b>Compassion:</b> Building thoughtful software that makes everyday tasks easier for real users.</li>
-    <li><b>Fairness & Rigor:</b> Writing clean, tested, well-documented code and taking pride in small details.</li>
-    <li><b>Initiative:</b> Trying things independently first, isolating problems systematically, and learning fast.</li>
-    <li><b>Accountability:</b> Taking full ownership of my work from design to delivery.</li>
-  </ul>
-</details>
+
 
 ---
 
