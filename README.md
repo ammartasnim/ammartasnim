@@ -5,7 +5,7 @@
 
 <!-- Quick Links Bar (XP Toolbar Style) -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/www.linkedin.com/in/tasnim-ammar-6a7a633a1">
+  <a href="https://www.linkedin.com/in/tasnim-ammar-6a7a633a1">
     <img src="https://img.shields.io/badge/LinkedIn-0961CA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:tasnimammar2005@gmail.com">
