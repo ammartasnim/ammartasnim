@@ -6,7 +6,7 @@
 <!-- Quick Links Bar (XP Toolbar Style) -->
 <p align="center">
   <a href="https://40-66-48-122.sslip.io/p/tesnim-6ea517">
-    <img src="https://img.shields.io/badge/Portfolio_purple" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/published-portfolio-blue" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/tasnim-ammar-6a7a633a1">
     <img src="https://img.shields.io/badge/LinkedIn-0961CA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
